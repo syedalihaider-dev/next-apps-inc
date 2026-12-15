@@ -18,6 +18,7 @@ export const metadata = {
 export default function Home() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: '{"@context":"https://schema.org","@type":"Organization","name":"Next Apps Inc","url":"https://www.nextappsinc.com/"}' }} />
       <Banner />
       <About />
       <Services />
