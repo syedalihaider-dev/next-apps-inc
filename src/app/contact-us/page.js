@@ -3,7 +3,7 @@ import ContactSection from "@/components/common/ContactSection";
 import LocationSection from "@/components/contact/LocationSection";
 
 export const metadata = {
-    title: "Contact Us | Next Apps",
+    title: "Contact Next Apps | Mobile App Development Inquiries",
     description: "Get in touch with Next Apps for innovative mobile app solutions and tech consulting.",
 };
 
