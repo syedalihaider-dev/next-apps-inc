@@ -67,7 +67,7 @@ const AboutFAQ = () => {
                 <div className={`${styles.headerContent} text-center mb-3`}>
                     <span className={styles.badge}>FAQ'S</span>
                     <h2 className={styles.heading}>
-                        Frequently Ask <span className="primarytxt">Questions</span>
+                        Frequently Asked <span className="primarytxt">Questions</span>
                     </h2>
                 </div>
 
