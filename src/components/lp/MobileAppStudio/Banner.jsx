@@ -1,5 +1,6 @@
 "use client"
 
+import { submitInquiry } from '@/lib/inquiry-attribution.mjs';
 import React, { useState } from 'react'
 import Image from 'next/image'
 import styles from './Banner.module.css'
@@ -65,7 +66,7 @@ const Banner = () => {
         };
 
         try {
-            const response = await fetch("/api/lp-mobile-app-studio", {
+            const response = await submitInquiry("lp/MobileAppStudio/Banner", "/api/lp-mobile-app-studio", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(data)

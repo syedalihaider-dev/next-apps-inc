@@ -1,3 +1,4 @@
+import { submitInquiry } from '@/lib/inquiry-attribution.mjs';
 import React, { useState } from 'react';
 import Image from 'next/image';
 import styles from './ContactForm.module.css';
@@ -82,7 +83,7 @@ const FormContent = () => {
         };
 
         try {
-            const response = await fetch("/api/lp-mobile-app-studio", {
+            const response = await submitInquiry("lp/MobileAppStudio/ContactForm", "/api/lp-mobile-app-studio", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(data)

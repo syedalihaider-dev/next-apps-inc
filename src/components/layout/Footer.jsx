@@ -37,6 +37,9 @@ const Footer = () => {
                         <div className={styles.footerCol}>
                             <h4 className={styles.footerTitle}>Services</h4>
                             <ul className={styles.footerLinks}>
+                                <li><Link href="/services/mobile-app-development-services">MOBILE APP DEVELOPMENT</Link></li>
+                                <li><Link href="/services/ai-workflow-automation-services">AI WORKFLOW AUTOMATION</Link></li>
+                                <li><Link href="/services/web-application-development-services">WEB APPLICATION DEVELOPMENT</Link></li>
                                 <li><Link href="/services/android-app-development-services">ANDROID APP DEVELOPMENT</Link></li>
                                 <li><Link href="/services/app-prototyping-services">APP PROTOTYPING</Link></li>
                                 <li><Link href="/services/app-store-optimization-services">APP STORE OPTIMIZATION</Link></li>

@@ -1,3 +1,4 @@
+import { reportInquiry } from '@/lib/report-inquiry.mjs';
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 
@@ -60,15 +61,17 @@ export async function POST(req) {
             </div>
         `;
 
+        await reportInquiry(body.inquiry);
+
         // Send thank you email to user
         await transporter.sendMail({
             from: '"Next Apps Inc" <sales@nextappinc.com>',
             to: email,
             subject: 'Thank You for Contacting Us',
             html: thankYouMessage,
-        });
+        }).catch(() => console.warn('Team inquiry accepted; visitor confirmation could not be sent.'));
 
-        return NextResponse.json({ success: true, message: 'Emails sent successfully!' }, { status: 200 });
+        return NextResponse.json({ success: true, message: 'Inquiry received!' }, { status: 200 });
 
     } catch (error) {
         console.error('Email sending error:', error);

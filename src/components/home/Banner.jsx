@@ -1,4 +1,5 @@
 "use client";
+import { submitInquiry } from '@/lib/inquiry-attribution.mjs';
 import React, { useState, useEffect } from 'react';
 import styles from './Banner.module.css';
 import Image from 'next/image';
@@ -27,7 +28,7 @@ const Banner = () => {
         setStatus({ loading: true, success: false, error: null });
 
         try {
-            const response = await fetch('/api/contact', {
+            const response = await submitInquiry('home/Banner', '/api/contact', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({

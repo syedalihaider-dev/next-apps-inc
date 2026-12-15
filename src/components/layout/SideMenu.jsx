@@ -4,6 +4,9 @@ import Link from 'next/link';
 import styles from './SideMenu.module.css';
 
 const services = [
+    { name: 'MOBILE APP DEVELOPMENT', href: '/services/mobile-app-development-services' },
+    { name: 'AI WORKFLOW AUTOMATION', href: '/services/ai-workflow-automation-services' },
+    { name: 'WEB APPLICATION DEVELOPMENT', href: '/services/web-application-development-services' },
     { name: 'ANDROID APP DEVELOPMENT', href: '/services/android-app-development-services' },
     { name: 'APP PROTOTYPING', href: '/services/app-prototyping-services' },
     { name: 'APP STORE OPTIMIZATION', href: '/services/app-store-optimization-services' },

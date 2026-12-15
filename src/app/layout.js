@@ -1,6 +1,7 @@
 import { Bricolage_Grotesque } from "next/font/google";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
+import InquiryEntry from "@/components/common/InquiryEntry";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ContactScrollHandler from "@/components/common/ContactScrollHandler";
@@ -73,6 +74,7 @@ export default function RootLayout({ children }) {
           `}
         </Script>
 
+        <InquiryEntry />
         <Header />
         {children}
         <Footer />

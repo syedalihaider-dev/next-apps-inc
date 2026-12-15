@@ -1,3 +1,4 @@
+import { reportInquiry } from '@/lib/report-inquiry.mjs';
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 
@@ -80,6 +81,8 @@ export async function POST(req) {
         };
 
         await transporter.sendMail(mailOptions);
+
+        await reportInquiry(body.inquiry);
 
         return NextResponse.json({ message: "Email sent successfully" }, { status: 200 });
     } catch (error) {

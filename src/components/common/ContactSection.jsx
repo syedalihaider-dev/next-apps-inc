@@ -1,4 +1,5 @@
 "use client";
+import { submitInquiry } from '@/lib/inquiry-attribution.mjs';
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
@@ -6,9 +7,9 @@ import styles from './ContactSection.module.css';
 import MyButton from '@/components/layout/MyButton';
 import { SITE_CONFIG } from '@/configs/site-config';
 
-const ContactSection = ({ isNewDesign = false }) => {
+const ContactSection = ({ isNewDesign = false, initialService }) => {
     const router = useRouter();
-    const [selectedServices, setSelectedServices] = useState([]);
+    const [selectedServices, setSelectedServices] = useState(initialService ? [initialService] : []);
     const [formData, setFormData] = useState({
         name: '',
         phone: '',
@@ -33,7 +34,7 @@ const ContactSection = ({ isNewDesign = false }) => {
         setStatus({ loading: true, success: false, error: null });
 
         try {
-            const response = await fetch('/api/contact', {
+            const response = await submitInquiry('common/ContactSection', '/api/contact', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -61,6 +62,8 @@ const ContactSection = ({ isNewDesign = false }) => {
 
     const services = [
         { id: 'mobile-app', name: 'Mobile App' },
+        { id: 'ai-automation', name: 'AI Automation' },
+        { id: 'web-app', name: 'Web App' },
         { id: 'website', name: 'Website' },
         { id: 'custom-software', name: 'Custom Software' },
         { id: 'game', name: 'Game' },
@@ -119,8 +122,7 @@ const ContactSection = ({ isNewDesign = false }) => {
                         <>
                             <span className={styles.badge}>CONTACT US</span>
                             <h2 className={styles.heading}>
-                                Ready to <span className={styles.highlight}>Build a Strategy </span><br />
-                                That Works in the <span className={styles.highlight}>Real World.</span>
+                                Tell us about <span className={styles.highlight}>your project.</span>
                             </h2>
                         </>
                     ) : (

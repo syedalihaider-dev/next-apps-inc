@@ -1,4 +1,5 @@
 "use client";
+import { submitInquiry } from '@/lib/inquiry-attribution.mjs';
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import styles from './ExitIntentPopup.module.css';
@@ -32,7 +33,7 @@ const ExitIntentPopup = () => {
         setExitStatus({ loading: true, success: false, error: null });
 
         try {
-            const response = await fetch('/api/contact', {
+            const response = await submitInquiry('common/ExitIntentPopup', '/api/contact', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
