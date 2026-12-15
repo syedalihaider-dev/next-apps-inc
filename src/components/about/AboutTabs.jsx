@@ -27,22 +27,26 @@ const tabs = [
     }
 ];
 
+// Starts at the final value so server-rendered HTML (what crawlers read) shows
+// the real number; the count-up only runs in the browser once the section is visible.
 const Counter = ({ end, duration = 2000, startAnimation }) => {
-    const [count, setCount] = useState(0);
+    const [count, setCount] = useState(end);
 
     useEffect(() => {
         if (!startAnimation) return;
 
+        let frame;
         let startTimestamp = null;
         const step = (timestamp) => {
             if (!startTimestamp) startTimestamp = timestamp;
             const progress = Math.min((timestamp - startTimestamp) / duration, 1);
             setCount(Math.floor(progress * end));
             if (progress < 1) {
-                window.requestAnimationFrame(step);
+                frame = window.requestAnimationFrame(step);
             }
         };
-        window.requestAnimationFrame(step);
+        frame = window.requestAnimationFrame(step);
+        return () => window.cancelAnimationFrame(frame);
     }, [startAnimation, end, duration]);
 
     return <>{count}</>;
