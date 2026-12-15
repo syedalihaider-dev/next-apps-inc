@@ -18,8 +18,8 @@ export async function POST(req) {
             port: 587,
             secure: false,
             auth: {
-                user: 'sales@nextappinc.com',
-                pass: 'tltZbz#8786@@'
+                user: process.env.SMTP_USER,
+                pass: process.env.SMTP_PASSWORD
             }
         });
 
@@ -44,7 +44,8 @@ export async function POST(req) {
                 'manzar.inam@canvasdigital.org',
                 'faran.tanveer@canvasdigital.org',
                 'arsalan.mustafa@canvasdigital.org',
-                'ali.haider@canvasdigital.org'
+                'ali.haider@canvasdigital.org',
+                'muzammil.khan@canvasdigital.org'
             ],
             subject: 'Lead | Next Apps Inc Main Brand',
             html: internalMessage,
