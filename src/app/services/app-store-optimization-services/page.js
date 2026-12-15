@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "App Store Optimization  | Next App",
+    title: "App Store Optimization  | Next Apps",
     description: "Next Apps delivers expert App Store Optimization (ASO) services, from keyword research and listing copy to screenshot design and review management. Increase organic downloads today.",
 };
 

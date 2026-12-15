@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "Flutter App Development | Next App",
+    title: "Flutter App Development | Next Apps",
     description: "Next Apps delivers expert Flutter app development, one codebase, native iOS and Android performance. Build faster, ship sooner, and reach both platforms without doubling your budget.",
 };
 

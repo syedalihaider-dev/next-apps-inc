@@ -1,7 +1,7 @@
 export const offerings = {
     'mobile-app-development-services': {
         name: 'Mobile App', title: 'Custom mobile app development services',
-        description: 'Plan an iOS or Android app with Next App. Explore cross-platform development, scope an MVP, and discuss the features your first release needs.',
+        description: 'Plan an iOS or Android app with Next Apps. Explore cross-platform development, scope an MVP, and discuss the features your first release needs.',
         intro: 'What should someone be able to do on their phone? Book a visit, complete a delivery, or check an order. Start with that task and we can help you decide what belongs in your first release.',
         image: '/services/cross-platform-hand-mockup.png', imageAlt: 'Mobile application interface on a handheld phone',
         heading: 'Which kind of app fits your project?',
@@ -29,7 +29,7 @@ export const offerings = {
     },
     'web-application-development-services': {
         name: 'Web App', title: 'Custom web application development services',
-        description: 'Plan a customer portal, internal business tool, or SaaS MVP with Next App. Discuss user roles, API integrations, and the first workflow to build.',
+        description: 'Plan a customer portal, internal business tool, or SaaS MVP with Next Apps. Discuss user roles, API integrations, and the first workflow to build.',
         intro: 'A customer wants to check an order without calling. An operations team needs to approve requests without chasing spreadsheets. A custom web app gives each person a place to do the work in their browser.',
         image: '/services/prototype-demo.webp', imageAlt: 'Application prototype prepared for review',
         heading: 'What do your users need to do?',

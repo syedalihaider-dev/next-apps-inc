@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "AR/VR App Development | Next App",
+    title: "AR/VR App Development | Next Apps",
     description: "Next Apps delivers expert AR/VR app development alongside web development, e-commerce, game development, and custom software.",
 };
 

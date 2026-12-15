@@ -12,8 +12,8 @@ export async function generateMetadata({ params }) {
     const { service } = await params;
     const offer = offerings[service];
     if (!offer) notFound();
-    return { title: offer.title + ' | Next App', description: offer.description,
-        alternates: { canonical: 'https://www.nextappinc.com/services/' + service },
+    return { title: offer.title + ' | Next Apps', description: offer.description,
+        alternates: { canonical: '/services/' + service },
         robots: { index: true, follow: true } };
 }
 

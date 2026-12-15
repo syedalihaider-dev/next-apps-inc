@@ -4,6 +4,11 @@ import GoogleConversion from "@/components/GoogleConversion";
 import styles from './thank-you.module.css';
 import MyButton from '@/components/layout/MyButton';
 
+export const metadata = {
+    title: 'Thank You | Next Apps',
+    robots: { index: false, follow: false },
+};
+
 export default function ThankYou() {
     return (
         <>  

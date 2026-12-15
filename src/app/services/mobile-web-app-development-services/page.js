@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "Mobile Web App Development | Next App",
+    title: "Mobile Web App Development | Next Apps",
     description: "Next Apps delivers expert mobile web app development alongside web development, e-commerce, game development, and custom software. Get a free consultation today.",
 };
 

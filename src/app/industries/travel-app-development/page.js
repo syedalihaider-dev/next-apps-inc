@@ -13,7 +13,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: " Travel App Development | Next App",
+    title: " Travel App Development | Next Apps",
     description: "Next Apps offers comprehensive travel digital solutions, including booking platforms, OTAs, hotel management systems, tour apps, and traveler tools, serving businesses worldwide.",
 };
 

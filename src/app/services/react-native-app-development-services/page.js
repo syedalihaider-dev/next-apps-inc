@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "React Native App Development | Next App",
+    title: "React Native App Development | Next Apps",
     description: "Next Apps offers expert React Native development for cross-platform iOS and Android apps with native UI, supported by Meta, trusted by Discord, Shopify, and Microsoft.",
 };
 

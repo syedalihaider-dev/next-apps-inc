@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "App Prototyping | Next App",
+    title: "App Prototyping | Next Apps",
     description: " Next Apps delivers expert app prototyping services — from wireframes and clickable mockups to interactive MVP demos. Validate your idea before full investment.",
 };
 

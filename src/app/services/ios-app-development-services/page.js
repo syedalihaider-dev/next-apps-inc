@@ -15,7 +15,7 @@ import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
 
 export const metadata = {
-    title: "Custom iOS App Development | Next App",
+    title: "Custom iOS App Development | Next Apps",
     description: "Next Apps delivers expert custom iOS app development alongside web development, e-commerce, game development, and custom software. Get a free consultation today.",
 };
 
