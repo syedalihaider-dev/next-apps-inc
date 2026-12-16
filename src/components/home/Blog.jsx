@@ -1,36 +1,12 @@
 import Link from "next/link";
-// import Image from "next/image";
 import styles from "./Blog.module.css";
 import MyButton from '@/components/layout/MyButton';
+import { getPosts } from '@/lib/blog';
 
-const blogs = [
-    {
-        id: 1,
-        image: "/blog-01.webp",
-        title: "Create YouTube Ads Like a Pro in 10 Simple Steps",
-        description: "Lorem ipsum dolor sit amet consectetur Tempus sem nulla euismod nulla quis venenatis tellus.",
-        date: "November 29, 2025",
-        readTime: "3 min read"
-    },
-    {
-        id: 2,
-        image: "/blog-02.webp",
-        title: "Create YouTube Ads Like a Pro in 10 Simple Steps",
-        description: "Lorem ipsum dolor sit amet consectetur Tempus sem nulla euismod nulla quis venenatis tellus.",
-        date: "November 29, 2025",
-        readTime: "3 min read"
-    },
-    {
-        id: 3,
-        image: "/blog-03.webp",
-        title: "Create YouTube Ads Like a Pro in 10 Simple Steps",
-        description: "Lorem ipsum dolor sit amet consectetur Tempus sem nulla euismod nulla quis venenatis tellus.",
-        date: "November 29, 2025",
-        readTime: "3 min read"
-    }
-];
-
+/** The three newest articles from content/blog. Renders nothing until the first article is published. */
 const Blog = () => {
+    const posts = getPosts().slice(0, 3);
+    if (!posts.length) return null;
     return (
         <section className={styles.blogSection}>
             <div className="container">
@@ -41,19 +17,19 @@ const Blog = () => {
                         </span>
                     </h2>
                     <div className={styles.viewMoreBtn}>
-                        <MyButton text="View More" className="btn_white" />
+                        <MyButton text="View More" link="/blog" className="btn_white" />
                     </div>
                 </div>
 
                 <div className="row g-4">
-                    {blogs.map((blog) => (
-                        <div key={blog.id} className="col-lg-4 col-md-4">
+                    {posts.map((post) => (
+                        <div key={post.slug} className="col-lg-4 col-md-4">
                             <div className={styles.blogCard}>
                                 <div className={styles.cardThumb}>
-                                    <img src={blog.image} alt={blog.title} />
+                                    <img src={post.cover} alt="" loading="lazy" />
                                 </div>
-                                <h3 className={styles.cardTitle}>{blog.title}</h3>
-                                <p className={styles.cardDesc}>{blog.description}</p>
+                                <h3 className={styles.cardTitle}>{post.title}</h3>
+                                <p className={styles.cardDesc}>{post.description}</p>
                                 <div className={styles.cardMeta}>
                                     <div className={styles.metaItem}>
                                         <span className={styles.metaIcon}>
@@ -64,7 +40,7 @@ const Blog = () => {
                                                 <line x1="3" y1="10" x2="21" y2="10"></line>
                                             </svg>
                                         </span>
-                                        <span>{blog.date}</span>
+                                        <time dateTime={post.date}>{post.dateLabel}</time>
                                     </div>
                                     <div className={styles.metaItem}>
                                         <span className={styles.metaIcon}>
@@ -73,10 +49,10 @@ const Blog = () => {
                                                 <polyline points="12 6 12 12 16 14"></polyline>
                                             </svg>
                                         </span>
-                                        <span>{blog.readTime}</span>
+                                        <span>{post.readTime}</span>
                                     </div>
                                 </div>
-                                <Link href="#" className={styles.readLink}>
+                                <Link href={'/blog/' + post.slug} className={styles.readLink}>
                                     Read Article
                                     <svg width="50" height="50" viewBox="0 0 36 36" fill="none">
                                         <path d="M27 19V25C27 25.5304 26.7893 26.0391 26.4142 26.4142C26.0391 26.7893 25.5304 27 25 27H11C10.4696 27 9.96086 26.7893 9.58579 26.4142C9.21071 26.0391 9 25.5304 9 25V11C9 10.4696 9.21071 9.96086 9.58579 9.58579C9.96086 9.21071 10.4696 9 11 9H17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

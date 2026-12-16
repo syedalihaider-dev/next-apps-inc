@@ -1,4 +1,5 @@
 import { offerings } from './services/[service]/offerings';
+import { getPosts } from '@/lib/blog';
 
 const base = 'https://www.nextappsinc.com';
 
@@ -21,7 +22,8 @@ export default function sitemap() {
         { url: base, priority: 1 },
         ...services.map(slug => ({ url: `${base}/services/${slug}`, priority: 0.9 })),
         ...industries.map(slug => ({ url: `${base}/industries/${slug}`, priority: 0.8 })),
-        ...['about-us', 'case-studies', 'contact-us'].map(slug => ({ url: `${base}/${slug}`, priority: 0.7 })),
+        ...['about-us', 'case-studies', 'contact-us', 'blog'].map(slug => ({ url: `${base}/${slug}`, priority: 0.7 })),
+        ...getPosts().map(post => ({ url: `${base}/blog/${post.slug}`, lastModified: post.date, priority: 0.6 })),
         ...['privacy-policy', 'terms-and-conditions'].map(slug => ({ url: `${base}/${slug}`, priority: 0.3 })),
     ];
 }

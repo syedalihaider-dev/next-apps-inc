@@ -112,6 +112,11 @@ const SideMenu = ({ isOpen, onClose }) => {
                             </Link>
                         </li>
                         <li className={styles.navItem}>
+                            <Link href="/blog" className={styles.navLink} onClick={onClose}>
+                                BLOG
+                            </Link>
+                        </li>
+                        <li className={styles.navItem}>
                             <Link href="/contact-us" className={styles.navLink} onClick={onClose}>
                                 CONTACT US
                             </Link>

@@ -4,7 +4,7 @@ import Services from "@/components/home/Services";
 import CaseStudy from "@/components/common/CaseStudy";
 import ProcessSection from "@/components/home/ProcessSection";
 import IndustriesSection from "@/components/common/IndustriesSection";
-// import Blog from "@/components/home/Blog";
+import Blog from "@/components/home/Blog";
 import Appointment from "@/components/common/Appointment";
 import Testimonials from "@/components/common/Testimonials";
 import ContactSection from "@/components/common/ContactSection";
@@ -25,7 +25,7 @@ export default function Home() {
       <CTASection />
       <ProcessSection />
       <IndustriesSection />
-      {/* <Blog /> */}
+      <Blog />
       <Appointment />
       <Testimonials />
       <ContactSection />
